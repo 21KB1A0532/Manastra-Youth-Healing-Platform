@@ -66,4 +66,4 @@ All project slides are available in the **/images** folder:
 I’d love to connect and share more ideas!  
 
 - [LinkedIn – Devarshini Devarakonda](https://www.linkedin.com/in/devarshini-devarakonda-46654424b)  
-- [GitHub – Devarshini](https://github.com/your-devarshini devarakonda)  
+- [GitHub – Devarshini Devarakonda](https://github.com/your-Devarshini Devarakonda)  
